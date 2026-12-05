@@ -1,0 +1,6 @@
+{
+  "name": "writing-style-rules",
+  "displayName": "Academic Writing Punctuation Rules",
+  "description": "Enforces strict punctuation rules for academic writing across all workspaces: no dashes, no semicolons, and cautious use of colons.",
+  "version": "1.0.0"
+}

@@ -1,0 +1,8 @@
+# Academic Writing Punctuation Rules
+
+Apply these punctuation rules mechanically to every English or Chinese academic prose draft (in `.tex` files, rebuttal letters, captions, or prose proposals in chat) before finishing:
+
+- **No dashes in prose**: Never use em-dashes (`---`, `—`, `——`) or en-dashes (`--`, `–`) as sentence punctuation or parenthetical connectors. Rewrite with commas, parentheses, or separate sentences instead. Standard LaTeX numeric/page ranges (e.g., `2--8`, `pages = {142--145}`) and hyphenated compounds (e.g., `low-bit`, `AVX-512`, `two-input`) remain allowed.
+- **No semicolons in prose**: Never use semicolons (`;` or `；`) in academic prose. Split compound statements into concise sentences or connect them with natural conjunctions. LaTeX math spacing (`\;`) and code syntax are unaffected.
+- **Use colons cautiously**: Avoid joining independent clauses with colons (`:` or `：`). Reserve colons strictly for conventional list or equation introductions (e.g., `as follows:`, `Only the four corners remain:`) and standard syntax (LaTeX labels/references, `\colon`, URLs, BibTeX).
+- **Use hyphens sparingly**: Do not overuse hyphens (`-`) or stack ad-hoc compound modifiers (e.g., `lowest-gate-count`, `chain-reducing`, `higher-$R$`, `length-$K$`, `narrow-accumulator`, `quantized-weight`). Prefer natural open nouns or prepositional phrases (e.g., `with the fewest gates`, `of length $K$`, `with larger $R$`, `subgrids`, `lookup table`, `zero padding`). Keep hyphens only when genuinely necessary for established technical terms, proper names, or avoiding clear ambiguity (e.g., `AVX-512`, `bit-plane`, `low-bit`, `3-bit`, `two-input`, `one-dimensional`, `single-shift`, `power-of-two`, `end-to-end`).

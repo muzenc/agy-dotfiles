@@ -1,0 +1,3 @@
+# 官方或第三方 Marketplace 插件清单（每行一个，支持 plugin@marketplace 格式）
+# setup.sh 会自动跳过已安装的插件
+scientific-literature@antigravity-plugins-official
