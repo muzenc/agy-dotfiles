@@ -1,0 +1,4 @@
+interface:
+  display_name: "research-innovation"
+  short_description: "读代码和实验结果，找创新点、设计对照，并按需实现和验证方法"
+  default_prompt: "用 $research-innovation 分析当前项目，找出证据最扎实的观察，并推荐一个能推翻核心假设的最小实验。"
